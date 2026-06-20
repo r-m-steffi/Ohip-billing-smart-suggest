@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "OHIP Billing SmartSuggest",
+  "version": "1.0.0",
+  "description": "Real-time AI-powered OHIP code recommendations for Ontario clinicians.",
+  "permissions": [
+    "sidePanel",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*.oscaronlineservices.com/*",
+    "http://localhost/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.oscaronlineservices.com/*", "http://localhost/*"],
+      "js": ["content.js"],
+      "all_frames": true
+    }
+  ],
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Click to open Billing Panel"
+  }
+}

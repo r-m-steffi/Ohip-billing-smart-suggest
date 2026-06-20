@@ -1,0 +1,19 @@
+# Python environment
+hack-medic-env/
+patient_summarizer/
+raw_data/
+venv/
+ENV/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local databases (optional - keep it if you want your teammate to have it instantly)
+ohip_fees.db
+
+# OS specific files
+.DS_Store
+Thumbs.db
